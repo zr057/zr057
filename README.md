@@ -8,7 +8,7 @@ B.Eng. candidate in Intelligent Vehicle Engineering at Hefei University of Techn
 
 ## Research profile
 
-My strongest research experience is an end-to-end lithium-ion battery health study: I conducted high-rate aging experiments, built the target dataset, developed a transfer-learning model, evaluated it across batteries, and led the first-author manuscript and its revisions. I am especially interested in battery health and prognostics, machine learning for physical systems, vehicle energy and thermal management, and intelligent vehicle control.
+My research connects experiments, data-driven modeling, and engineering validation. In a lithium-ion battery health study, I conducted high-rate aging experiments, built the target dataset, developed a transfer-learning model, evaluated it across batteries, and led the first-author manuscript and its revisions. My current interests include battery health and prognostics, machine learning for physical systems, vehicle energy and thermal management, and intelligent vehicle control.
 
 ### Current research at a glance
 
