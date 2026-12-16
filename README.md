@@ -27,6 +27,8 @@ A GJO-TCN-Transformer transfer-learning framework that transfers degradation kno
 - Evaluated four cross-battery transfer settings in MATLAB
 - Third revised manuscript submitted to the *Journal of The Electrochemical Society* on 7 Dec 2026; awaiting editor decision (JES-116943.R3)
 
+**Code availability:** The research repository is currently private during peer review. Reproducibility materials are available to faculty members upon request and will be released publicly after publication.
+
 ### [FollowMe Autonomous Shopping Cart](https://zr057.github.io/projects/follow-me-shopping-robot.html)
 
 A team-built indoor mobile-robot system connecting UWB target localization, global-local path planning, autonomous following, obstacle avoidance, and Ackermann motion control in a ROS workflow.
