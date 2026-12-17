@@ -29,7 +29,7 @@ My research connects experiments, data-driven modeling, and engineering validati
 - Designed cross-rate pre-training and fine-tuning experiments and compared the proposed method with TCN-Transformer and Transformer baselines across four transfer directions.
 - Led result organization, manuscript writing, and three rounds of revision.
 
-> The code repository remains private until the Version of Record is published. Reproducibility materials are available to faculty members upon request and will be released with the final publication.
+> **Access and reproducibility:** The article is published under the subscription model (non-open access). Research code and experimental data are not publicly released. Reproducibility materials may be shared with faculty members for academic review upon reasonable request, subject to advisor approval and data-use restrictions.
 
 ### [FollowMe Autonomous Shopping Cart](https://zr057.github.io/projects/follow-me-shopping-robot.html)
 
@@ -83,7 +83,7 @@ My research connects experiments, data-driven modeling, and engineering validati
 
 ## Publication
 
-**Rong Zhang**, Xilong Li, and Hai Wang. “Health Prediction of Lithium-ion Batteries via Cross-Rate Transfer Learning Based on a TCN-Transformer Model.” *Journal of The Electrochemical Society*, Accepted Manuscript published online 16 Dec 2026. **[https://doi.org/10.1149/1945-7111/aecfb5](https://doi.org/10.1149/1945-7111/aecfb5)**
+**Rong Zhang**, Xilong Li, and Hai Wang. “Health Prediction of Lithium-ion Batteries via Cross-Rate Transfer Learning Based on a TCN-Transformer Model.” *Journal of The Electrochemical Society*, Accepted Manuscript published online 16 Dec 2026. Subscription access. **[https://doi.org/10.1149/1945-7111/aecfb5](https://doi.org/10.1149/1945-7111/aecfb5)**
 
 ## Contact
 
