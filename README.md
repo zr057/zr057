@@ -1,21 +1,21 @@
 # Rong Zhang
 
-**Battery intelligence · Vehicle energy management · Autonomous systems**
+**Intelligent vehicles · Battery systems · Energy management · Mobile robotics**
 
-B.Eng. candidate in Intelligent Vehicle Engineering at Hefei University of Technology (expected Jun 2027). I study how data-driven models, physical experiments, and control methods can improve the reliability and intelligence of electrified vehicles.
+B.Eng. candidate in Intelligent Vehicle Engineering at Hefei University of Technology (expected Jun 2027). I use experiments, physical modeling, data-driven methods, and control algorithms to study intelligent and electrified vehicle systems.
 
-**[Research Portfolio](https://zr057.github.io)** · **[Selected Projects](https://zr057.github.io/#projects)** · **[Industry Experience](https://zr057.github.io/#experience)**
+**[Research Portfolio](https://zr057.github.io)** · **[Selected Projects](https://zr057.github.io/#research)** · **[Industry Experience](https://zr057.github.io/#experience)**
 
-## Research profile
+## Research and engineering profile
 
-My research connects experiments, data-driven modeling, and engineering validation. In a lithium-ion battery health study, I conducted high-rate aging experiments, built the target dataset, developed a transfer-learning model, evaluated it across batteries, and led the first-author manuscript and its revisions. My current interests include battery health and prognostics, machine learning for physical systems, vehicle energy and thermal management, and intelligent vehicle control.
+My work spans battery-health research, vehicle energy and thermal management, autonomous mobile robots, and automotive validation. Across these projects, I have designed experiments, built models and algorithms, integrated sensing and control modules, and evaluated results with quantitative evidence. The common thread is turning an engineering question into a method that can be tested in simulation or on a physical platform.
 
-### Current research at a glance
+### Research capability at a glance
 
-- **First-author article:** Accepted Manuscript available online from the *Journal of The Electrochemical Society* since 16 Dec 2026 · **[DOI: 10.1149/1945-7111/aecfb5](https://doi.org/10.1149/1945-7111/aecfb5)**
-- **Experimental work:** full-life high-rate aging tests on 3 commercial LG NMC32 pouch cells
-- **Modeling work:** GJO-TCN-Transformer with source-domain pre-training and target-domain fine-tuning
-- **Evaluation:** 8 public source cells, 3 laboratory target cells, and 4 cross-battery transfer settings; reported MAPE of **0.319%–0.444%**
+- **Experimental research:** completed full-life high-rate aging tests on three commercial pouch cells, built a target-domain dataset, and led a first-author battery-health manuscript now available online as an Accepted Manuscript.
+- **Algorithm and system integration:** led an autonomous shopping-cart project connecting UWB target sensing, A*/DWA planning, ROS coordination, embedded chassis control, and physical validation.
+- **Modeling and optimization:** built a Python PHEV simulation linking road-load demand, power split, battery SOC, heat generation, cooling, and four control strategies including an offline dynamic-programming benchmark.
+- **Engineering validation:** gained hands-on experience in automotive lighting validation, vehicle benchmarking, EMC testing, technical standards, and cross-team technical documentation through two industry placements.
 
 ## Selected research and engineering work
 
@@ -33,11 +33,13 @@ My research connects experiments, data-driven modeling, and engineering validati
 
 ### [FollowMe Autonomous Shopping Cart](https://zr057.github.io/projects/follow-me-shopping-robot.html)
 
-**Role:** Team project and system integration · **Stack:** ROS, C++, UWB, A*, DWA, PID
+**Role:** Project lead · Path-planning development · System integration · Experimental analysis
+
+**Research platform:** ROS, C++ interfaces, MATLAB algorithm studies, STM32 control, UWB, A*, DWA, and PID · **Public reference implementation:** Python
 
 - Developed an indoor following workflow that links target localization, global-local path planning, obstacle avoidance, and Ackermann motion control.
 - Used two vehicle-mounted UWB base stations and one target-worn tag to obtain target bearing and range for navigation.
-- Contributed to improved A* planning, A*/DWA integration, simulation validation, and physical-platform debugging.
+- Coordinated the technical route and contributed to improved A* planning, A*/DWA integration, simulation validation, and physical-platform debugging.
 - Achieved a mean following distance of **1.39 m** within the intended **1.0–1.5 m** operating interval.
 
 **[View repository](https://github.com/zr057/follow-me-shopping-robot)**
@@ -48,7 +50,8 @@ My research connects experiments, data-driven modeling, and engineering validati
 
 - Built an end-to-end simulation from CLTC-P road-load demand to power split, battery SOC, heat generation, cooling demand, and temperature evolution.
 - Implemented and compared CD-CS, ECMS, Thermal ECMS, and dynamic programming.
-- Examined the trade-off among fuel consumption, SOC sustainability, battery temperature, and cooling power.
+- Evaluated fuel, electrical energy, terminal SOC, battery temperature, and cooling demand under a unified comparison framework.
+- Used dynamic programming as an offline global reference; under the report's unified evaluation, it achieved **7.05 L/100 km** versus **13.98 L/100 km** for Thermal ECMS, while remaining unsuitable for direct real-time deployment.
 
 **[View repository](https://github.com/zr057/PHEV-Energy-Thermal-Management)**
 
@@ -71,7 +74,7 @@ My research connects experiments, data-driven modeling, and engineering validati
 - Compared ISO 11452-1:2025 with earlier international and Chinese editions and reviewed revision materials for scope, terminology, parameters, test methods, figures, units, and normative wording.
 - Participated in vehicle-level EMC test preparation, operating-condition setup, monitoring, record checking, and result organization in semi-anechoic and reverberation-chamber environments.
 - Gained practical exposure to CANoe, CAN/CAN FD, LIN, and Ethernet for observing vehicle functions and communication status during validation.
-- Supported industry-needs research, internal technical reviews, and standards-drafting meetings by organizing feedback, issue lists, meeting records, and revision documents.
+- Participated in standards-drafting group meetings related to automotive component immunity standards, and supported industry-needs research, internal technical reviews, feedback consolidation, issue lists, meeting records, and revision documents.
 
 ## Technical toolkit
 
@@ -79,6 +82,7 @@ My research connects experiments, data-driven modeling, and engineering validati
 - **Machine learning:** transfer learning, TCN, Transformer, time-series modeling, feature engineering, hyperparameter optimization
 - **Vehicle and battery systems:** battery SOH prediction, energy management, thermal modeling, automotive EMC and standards analysis
 - **Robotics and control:** ROS, Gazebo, A*, DWA, PID control, UWB localization, mobile-robot integration
+- **Automotive networks and tools:** practical exposure to CANoe, CAN/CAN FD, LIN, and Automotive Ethernet
 - **Engineering practice:** experimental design, data acquisition, comparative validation, technical documentation, bilingual technical communication
 
 ## Publication
@@ -87,4 +91,4 @@ My research connects experiments, data-driven modeling, and engineering validati
 
 ## Contact
 
-Project evidence, figures, and contact information are available on my **[research portfolio](https://zr057.github.io)**.
+**Email:** [zhangrong200506@126.com](mailto:zhangrong200506@126.com) · **Portfolio:** [zr057.github.io](https://zr057.github.io)
