@@ -12,7 +12,7 @@ My work spans battery-health research, vehicle energy and thermal management, au
 
 ### Research capability at a glance
 
-- **Experimental research:** completed full-life high-rate aging tests on three commercial pouch cells, built a target-domain dataset, and led a first-author battery-health manuscript now available online as an Accepted Manuscript.
+- **Experimental research:** completed full-life high-rate aging tests on three commercial pouch cells, built a target-domain dataset, and led a first-author battery-health manuscript now published online as an Accepted Manuscript.
 - **Algorithm and system integration:** led an autonomous shopping-cart project connecting UWB target sensing, A*/DWA planning, ROS coordination, embedded chassis control, and physical validation.
 - **Modeling and optimization:** built a Python PHEV simulation linking road-load demand, power split, battery SOC, heat generation, cooling, and four control strategies including an offline dynamic-programming benchmark.
 - **Engineering validation:** gained hands-on experience in automotive lighting validation, vehicle benchmarking, EMC testing, technical standards, and cross-team technical documentation through two industry placements.
@@ -29,7 +29,7 @@ My work spans battery-health research, vehicle energy and thermal management, au
 - Designed cross-rate pre-training and fine-tuning experiments and compared the proposed method with TCN-Transformer and Transformer baselines across four transfer directions.
 - Led result organization, manuscript writing, and three rounds of revision.
 
-> **Access and reproducibility:** The Accepted Manuscript has been available online since 16 Dec 2026 through subscription access (non-open access). Research code and experimental data are not publicly released. Reproducibility materials may be shared with faculty members for academic review upon reasonable request, subject to advisor approval and data-use restrictions.
+> **Access and reproducibility:** The Accepted Manuscript was published online on 16 Dec 2026 through subscription access (non-open access). Research code and experimental data are not publicly released. Reproducibility materials may be shared with faculty members for academic review upon reasonable request, subject to advisor approval and data-use restrictions.
 
 ### [FollowMe Autonomous Shopping Cart](https://zr057.github.io/projects/follow-me-shopping-robot.html)
 
@@ -87,7 +87,7 @@ My work spans battery-health research, vehicle energy and thermal management, au
 
 ## Publication
 
-**Rong Zhang**, Xilong Li, and Hai Wang. “Health Prediction of Lithium-ion Batteries via Cross-Rate Transfer Learning Based on a TCN-Transformer Model.” *Journal of The Electrochemical Society*, Accepted Manuscript available online since 16 Dec 2026. Subscription access. **[https://doi.org/10.1149/1945-7111/aecfb5](https://doi.org/10.1149/1945-7111/aecfb5)**
+**Rong Zhang**, Xilong Li, and Hai Wang. “Health Prediction of Lithium-ion Batteries via Cross-Rate Transfer Learning Based on a TCN-Transformer Model.” *Journal of The Electrochemical Society*, Accepted Manuscript published online on 16 Dec 2026. Subscription access. **[https://doi.org/10.1149/1945-7111/aecfb5](https://doi.org/10.1149/1945-7111/aecfb5)**
 
 ## Contact
 
