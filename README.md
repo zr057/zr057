@@ -12,7 +12,7 @@ My research connects experiments, data-driven modeling, and engineering validati
 
 ### Current research at a glance
 
-- **First-author article:** Accepted Manuscript published online by the *Journal of The Electrochemical Society* on 16 Dec 2026 · **[DOI: 10.1149/1945-7111/aecfb5](https://doi.org/10.1149/1945-7111/aecfb5)**
+- **First-author article:** Accepted Manuscript available online from the *Journal of The Electrochemical Society* since 16 Dec 2026 · **[DOI: 10.1149/1945-7111/aecfb5](https://doi.org/10.1149/1945-7111/aecfb5)**
 - **Experimental work:** full-life high-rate aging tests on 3 commercial LG NMC32 pouch cells
 - **Modeling work:** GJO-TCN-Transformer with source-domain pre-training and target-domain fine-tuning
 - **Evaluation:** 8 public source cells, 3 laboratory target cells, and 4 cross-battery transfer settings; reported MAPE of **0.319%–0.444%**
@@ -29,7 +29,7 @@ My research connects experiments, data-driven modeling, and engineering validati
 - Designed cross-rate pre-training and fine-tuning experiments and compared the proposed method with TCN-Transformer and Transformer baselines across four transfer directions.
 - Led result organization, manuscript writing, and three rounds of revision.
 
-> **Access and reproducibility:** The Accepted Manuscript was published online on 16 Dec 2026 and is available through subscription access (non-open access). Research code and experimental data are not publicly released. Reproducibility materials may be shared with faculty members for academic review upon reasonable request, subject to advisor approval and data-use restrictions.
+> **Access and reproducibility:** The Accepted Manuscript has been available online since 16 Dec 2026 through subscription access (non-open access). Research code and experimental data are not publicly released. Reproducibility materials may be shared with faculty members for academic review upon reasonable request, subject to advisor approval and data-use restrictions.
 
 ### [FollowMe Autonomous Shopping Cart](https://zr057.github.io/projects/follow-me-shopping-robot.html)
 
@@ -83,7 +83,7 @@ My research connects experiments, data-driven modeling, and engineering validati
 
 ## Publication
 
-**Rong Zhang**, Xilong Li, and Hai Wang. “Health Prediction of Lithium-ion Batteries via Cross-Rate Transfer Learning Based on a TCN-Transformer Model.” *Journal of The Electrochemical Society*, Accepted Manuscript published online 16 Dec 2026. Subscription access. **[https://doi.org/10.1149/1945-7111/aecfb5](https://doi.org/10.1149/1945-7111/aecfb5)**
+**Rong Zhang**, Xilong Li, and Hai Wang. “Health Prediction of Lithium-ion Batteries via Cross-Rate Transfer Learning Based on a TCN-Transformer Model.” *Journal of The Electrochemical Society*, Accepted Manuscript available online since 16 Dec 2026. Subscription access. **[https://doi.org/10.1149/1945-7111/aecfb5](https://doi.org/10.1149/1945-7111/aecfb5)**
 
 ## Contact
 
