@@ -29,7 +29,7 @@ My research connects experiments, data-driven modeling, and engineering validati
 - Designed cross-rate pre-training and fine-tuning experiments and compared the proposed method with TCN-Transformer and Transformer baselines across four transfer directions.
 - Led result organization, manuscript writing, and three rounds of revision.
 
-> **Access and reproducibility:** The article is published under the subscription model (non-open access). Research code and experimental data are not publicly released. Reproducibility materials may be shared with faculty members for academic review upon reasonable request, subject to advisor approval and data-use restrictions.
+> **Access and reproducibility:** The Accepted Manuscript was published online on 16 Dec 2026 and is available through subscription access (non-open access). Research code and experimental data are not publicly released. Reproducibility materials may be shared with faculty members for academic review upon reasonable request, subject to advisor approval and data-use restrictions.
 
 ### [FollowMe Autonomous Shopping Cart](https://zr057.github.io/projects/follow-me-shopping-robot.html)
 
