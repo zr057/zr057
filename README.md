@@ -12,7 +12,7 @@ My research connects experiments, data-driven modeling, and engineering validati
 
 ### Current research at a glance
 
-- **First-author manuscript:** accepted by the *Journal of The Electrochemical Society* on 16 Dec 2026; publication details pending (JES-116943.R3)
+- **First-author article:** Accepted Manuscript published online by the *Journal of The Electrochemical Society* on 16 Dec 2026 · **[DOI: 10.1149/1945-7111/aecfb5](https://doi.org/10.1149/1945-7111/aecfb5)**
 - **Experimental work:** full-life high-rate aging tests on 3 commercial LG NMC32 pouch cells
 - **Modeling work:** GJO-TCN-Transformer with source-domain pre-training and target-domain fine-tuning
 - **Evaluation:** 8 public source cells, 3 laboratory target cells, and 4 cross-battery transfer settings; reported MAPE of **0.319%–0.444%**
@@ -29,7 +29,7 @@ My research connects experiments, data-driven modeling, and engineering validati
 - Designed cross-rate pre-training and fine-tuning experiments and compared the proposed method with TCN-Transformer and Transformer baselines across four transfer directions.
 - Led result organization, manuscript writing, and three rounds of revision.
 
-> The code repository remains private until the article is formally published. Reproducibility materials are available to faculty members upon request and will be released after publication.
+> The code repository remains private until the Version of Record is published. Reproducibility materials are available to faculty members upon request and will be released with the final publication.
 
 ### [FollowMe Autonomous Shopping Cart](https://zr057.github.io/projects/follow-me-shopping-robot.html)
 
@@ -83,7 +83,7 @@ My research connects experiments, data-driven modeling, and engineering validati
 
 ## Publication
 
-**Rong Zhang**, Xilong Li, and Hai Wang. “Health Prediction of Lithium-ion Batteries via Cross-Rate Transfer Learning Based on a TCN-Transformer Model.” Accepted by the *Journal of The Electrochemical Society* on 16 Dec 2026; publication details pending. Manuscript JES-116943.R3. DOI not yet available.
+**Rong Zhang**, Xilong Li, and Hai Wang. “Health Prediction of Lithium-ion Batteries via Cross-Rate Transfer Learning Based on a TCN-Transformer Model.” *Journal of The Electrochemical Society*, Accepted Manuscript published online 16 Dec 2026. **[https://doi.org/10.1149/1945-7111/aecfb5](https://doi.org/10.1149/1945-7111/aecfb5)**
 
 ## Contact
 
