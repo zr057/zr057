@@ -20,7 +20,7 @@ Undergraduate student in Intelligent Vehicle Engineering at Hefei University of 
 
 **Research question:** How can a mobile platform maintain stable target following under noisy measurements, moving goals, steering constraints, and indoor obstacles?
 
-- Led a five-member team to develop and validate the sensing–planning–control workflow on a Jetson-based Ackermann mobile robot, then explored transferring the validated system to a full-scale green shopping-cart prototype.
+- Led a five-member team to develop and validate the sensing–planning–control workflow on a Jetson-based Ackermann mobile robot, then explored transferring the validated system to a shopping-cart application prototype.
 - Recorded a mean following distance of **1.39 m**; across three simulated map sizes, the improved A* reduced explored nodes by **51.98%** and cumulative turning angle by **53.09%** on average.
 - The public Python repository reconstructs the planning logic for inspection and testing; it is not presented as the archived ROS source.
 
