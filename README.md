@@ -2,7 +2,7 @@
 
 **Intelligent vehicles · Battery systems · Energy management · Mobile robotics**
 
-B.Eng. candidate in Intelligent Vehicle Engineering at Hefei University of Technology (expected Jun 2027). I use experiments, physical modeling, data-driven methods, and control algorithms to study intelligent and electrified vehicle systems.
+Undergraduate student in Intelligent Vehicle Engineering at Hefei University of Technology (B.Eng. expected June 2027). I use experiments, physical modeling, data-driven methods, and control algorithms to study intelligent and electrified vehicle systems.
 
 **[Research Portfolio](https://zr057.github.io)** · **[Selected Projects](https://zr057.github.io/#research)** · **[Industry Experience](https://zr057.github.io/#experience)**
 
