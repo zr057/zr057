@@ -4,18 +4,13 @@
 
 Undergraduate student in Intelligent Vehicle Engineering at Hefei University of Technology (B.Eng. expected June 2027). I use experiments, physical modeling, data-driven methods, and control algorithms to study intelligent and electrified vehicle systems.
 
-**[Research Portfolio](https://zr057.github.io)** · **[Selected Projects](https://zr057.github.io/#research)** · **[Industry Experience](https://zr057.github.io/#experience)**
+**[Academic Portfolio](https://zr057.github.io)** · **[Selected Projects](https://zr057.github.io/#research)** · **[Publication](https://doi.org/10.1149/1945-7111/aecfb5)** · **[Email](mailto:zhangrong200506@126.com)**
 
-## Research and engineering profile
+## Research and engineering interests
 
-My work spans battery-health research, vehicle energy and thermal management, autonomous mobile robots, and automotive validation. Across these projects, I have designed experiments, built models and algorithms, integrated sensing and control modules, and evaluated results with quantitative evidence. The common thread is turning an engineering question into a method that can be tested in simulation or on a physical platform.
-
-### Research capability at a glance
-
-- **Experimental research:** completed full-life high-rate aging tests on three commercial pouch cells, built a target-domain dataset, and led a first-author battery-health manuscript now published online as an Accepted Manuscript.
-- **Algorithm and system integration:** led an autonomous shopping-cart project connecting UWB target sensing, A*/DWA planning, ROS coordination, embedded chassis control, and physical validation.
-- **Modeling and optimization:** built a Python PHEV simulation linking road-load demand, power split, battery SOC, heat generation, cooling, and four control strategies including an offline dynamic-programming benchmark.
-- **Engineering validation:** gained hands-on experience in automotive lighting validation, vehicle benchmarking, EMC testing, technical standards, and cross-team technical documentation through two industry placements.
+- **Battery intelligence:** health-feature extraction, cross-rate transfer learning, and time-series prediction for lithium-ion battery degradation.
+- **Intelligent mobile systems:** target sensing, path planning, motion control, and integration of algorithms with physical platforms.
+- **Electrified powertrains:** vehicle energy management, battery thermal modeling, and optimization-based strategy evaluation.
 
 ## Selected research and engineering work
 
@@ -40,7 +35,7 @@ My work spans battery-health research, vehicle energy and thermal management, au
 - Developed an indoor following workflow that links target localization, global-local path planning, obstacle avoidance, and Ackermann motion control.
 - Used two vehicle-mounted UWB base stations and one target-worn tag to obtain target bearing and range for navigation.
 - Coordinated the technical route and contributed to improved A* planning, A*/DWA integration, simulation validation, and physical-platform debugging.
-- Achieved a mean following distance of **1.39 m** within the intended **1.0–1.5 m** operating interval.
+- Recorded a mean following distance of **1.39 m** within the intended **1.0–1.5 m** operating interval; the improved planner reduced explored nodes by **51.98%** and cumulative turning angle by **53.09%** in the reported comparison.
 
 **[View repository](https://github.com/zr057/follow-me-shopping-robot)**
 
@@ -91,4 +86,5 @@ My work spans battery-health research, vehicle energy and thermal management, au
 
 ## Contact
 
-**Email:** [zhangrong200506@126.com](mailto:zhangrong200506@126.com) · **Portfolio:** [zr057.github.io](https://zr057.github.io)
+**Academic Portfolio:** [zr057.github.io](https://zr057.github.io)  
+**Email:** [zhangrong200506@126.com](mailto:zhangrong200506@126.com)
