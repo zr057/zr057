@@ -12,6 +12,10 @@ Undergraduate student in Intelligent Vehicle Engineering at Hefei University of 
 - **Intelligent mobile systems:** target sensing, path planning, motion control, and integration of algorithms with physical platforms.
 - **Electrified powertrains:** vehicle energy management, battery thermal modeling, and optimization-based strategy evaluation.
 
+## Education
+
+**Hefei University of Technology** · Bachelor of Engineering in Intelligent Vehicle Engineering · Sep 2023–Jun 2027 (expected)
+
 ## Selected research and engineering work
 
 ### [Cross-Rate Lithium-Ion Battery SOH Prediction](https://zr057.github.io/projects/battery-soh.html)
@@ -26,7 +30,7 @@ Undergraduate student in Intelligent Vehicle Engineering at Hefei University of 
 
 > **Access and reproducibility:** The Accepted Manuscript was published online on 16 Dec 2026 through subscription access (non-open access). Research code and experimental data are not publicly released. Reproducibility materials may be shared with faculty members for academic review upon reasonable request, subject to advisor approval and data-use restrictions.
 
-### [FollowMe Autonomous Shopping Cart](https://zr057.github.io/projects/follow-me-shopping-robot.html)
+### [Multimodal Autonomous Following Shopping Cart](https://zr057.github.io/projects/follow-me-shopping-robot.html)
 
 **Role:** Project lead · Path-planning development · System integration · Experimental analysis
 
@@ -50,16 +54,11 @@ Undergraduate student in Intelligent Vehicle Engineering at Hefei University of 
 
 **[View repository](https://github.com/zr057/PHEV-Energy-Thermal-Management)**
 
+## Publication
+
+**Rong Zhang**, Xilong Li, and Hai Wang. “Health Prediction of Lithium-ion Batteries via Cross-Rate Transfer Learning Based on a TCN-Transformer Model.” *Journal of The Electrochemical Society*, Accepted Manuscript published online on 16 Dec 2026. Subscription access. **[DOI: 10.1149/1945-7111/aecfb5](https://doi.org/10.1149/1945-7111/aecfb5)**
+
 ## Automotive industry experience
-
-### FORVIA HELLA Electronics · Automotive Lighting R&D Intern
-
-**Nanjing R&D Center · Jul–Aug 2025**
-
-- Supported pre-production validation for an intelligent projection-headlamp program, including full-scenario testing of 8 projection patterns, defect recording, data tracking, and fix verification.
-- Prepared test summaries and contributed validated procedures and parameters to user-operation and after-sales documentation.
-- Benchmarked 12 newly released global new-energy vehicles across intelligent lighting, convenience functions, and battery-management capabilities.
-- Participated in weekly English technical meetings between Chinese and German teams and prepared bilingual records of decisions and follow-up items.
 
 ### China Automotive Standardization Research Institute, CATARC · Intern
 
@@ -71,6 +70,22 @@ Undergraduate student in Intelligent Vehicle Engineering at Hefei University of 
 - Gained practical exposure to CANoe, CAN/CAN FD, LIN, and Ethernet for observing vehicle functions and communication status during validation.
 - Participated in standards-drafting group meetings related to automotive component immunity standards, and supported industry-needs research, internal technical reviews, feedback consolidation, issue lists, meeting records, and revision documents.
 
+### FORVIA HELLA Electronics · Automotive Lighting R&D Intern
+
+**Nanjing R&D Center · Jul–Aug 2025**
+
+- Supported pre-production validation for an intelligent projection-headlamp program, including full-scenario testing of 8 projection patterns, defect recording, data tracking, and fix verification.
+- Prepared test summaries and contributed validated procedures and parameters to user-operation and after-sales documentation.
+- Benchmarked 12 newly released global new-energy vehicles across intelligent lighting, convenience functions, and battery-management capabilities.
+- Participated in weekly English technical meetings between Chinese and German teams and prepared bilingual records of decisions and follow-up items.
+
+## Campus involvement
+
+**University Media Center · Photographer · Sep 2023–Sep 2025**
+
+- Produced more than 300 documentary photographs for official university communications; more than 80 were selected for university social media, admissions materials, and campus-culture showcases.
+- Mentored junior members during event assignments and coordinated work under time-sensitive publication requirements.
+
 ## Technical toolkit
 
 - **Programming and modeling:** MATLAB, Python, C++
@@ -79,10 +94,6 @@ Undergraduate student in Intelligent Vehicle Engineering at Hefei University of 
 - **Robotics and control:** ROS, Gazebo, A*, DWA, PID control, UWB localization, mobile-robot integration
 - **Automotive networks and tools:** practical exposure to CANoe, CAN/CAN FD, LIN, and Automotive Ethernet
 - **Engineering practice:** experimental design, data acquisition, comparative validation, technical documentation, bilingual technical communication
-
-## Publication
-
-**Rong Zhang**, Xilong Li, and Hai Wang. “Health Prediction of Lithium-ion Batteries via Cross-Rate Transfer Learning Based on a TCN-Transformer Model.” *Journal of The Electrochemical Society*, Accepted Manuscript published online on 16 Dec 2026. Subscription access. **[https://doi.org/10.1149/1945-7111/aecfb5](https://doi.org/10.1149/1945-7111/aecfb5)**
 
 ## Contact
 
