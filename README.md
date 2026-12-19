@@ -10,9 +10,7 @@ Undergraduate student in Intelligent Vehicle Engineering at Hefei University of 
 
 - Conducted full-lifecycle high-rate charge-discharge experiments on LG pouch cells and extracted degradation-sensitive health features from laboratory data and the NASA, CALCE, and XJTU datasets using Pearson correlation analysis.
 - Developed a cross-rate transfer-learning framework that combines TCN-based local temporal feature extraction, enhanced Transformer-based long-term dependency modeling, source-domain pre-training, and high-rate target-domain fine-tuning, with GJO used for hyperparameter optimization.
-- Achieved **0.319%–0.444% MAPE** across four cross-battery transfer settings. The resulting first-author paper was accepted by the *Journal of The Electrochemical Society* and published online as an Accepted Manuscript on **16 Dec 2026**.
-
-**Publication process.** The manuscript underwent two major revisions and one minor revision. The revisions strengthened the cross-battery transfer rationale, added ablation studies, clarified the experimental protocol, health features, methodological contribution, and implementation, and improved the figures and journal formatting. The final revision was submitted on 7 Dec 2026, and the manuscript was accepted by the *Journal of The Electrochemical Society* on **16 Dec 2026**.
+- Achieved **0.319%–0.444% MAPE** across four cross-battery transfer settings. After two major revisions and one minor revision, the first-author paper was accepted by the *Journal of The Electrochemical Society* and published online as an Accepted Manuscript on **16 Dec 2026**.
 
 **[Project page](https://zr057.github.io/projects/battery-soh.html)** · **[DOI](https://doi.org/10.1149/1945-7111/aecfb5)**
 
