@@ -16,10 +16,9 @@ Undergraduate student in Intelligent Vehicle Engineering at Hefei University of 
 
 ### [Multimodal Autonomous Following Shopping Cart](https://zr057.github.io/projects/follow-me-shopping-robot.html)
 
-- Led a five-member team to develop and validate a multimodal target-following system on a Jetson-based Ackermann research platform, then applied the validated workflow to a differential-drive shopping-cart prototype.
-- Integrated UWB AoA/PDOA localization, variable-step Kalman filtering, improved A* global planning, adaptive DWA local planning, and STM32 chassis control.
+- Led a five-member team to develop a multimodal target-following and active-obstacle-avoidance system integrating UWB sensing, path planning, and embedded motion control.
+- Developed and evaluated an improved A*/DWA fusion method in MATLAB, then validated mapping, navigation, and static/dynamic obstacle avoidance on a ROS mobile-robot platform.
 - Recorded a mean following distance of **1.39 m**; across three simulated map sizes, the improved A* reduced explored nodes by **51.98%** and cumulative turning angle by **53.09%** on average.
-- The public Python repository reconstructs the planning logic for inspection and testing; it is not presented as the archived ROS source.
 
 **[Project page](https://zr057.github.io/projects/follow-me-shopping-robot.html)** · **[Code repository](https://github.com/zr057/follow-me-shopping-robot)**
 
