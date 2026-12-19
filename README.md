@@ -12,6 +12,8 @@ Undergraduate student in Intelligent Vehicle Engineering at Hefei University of 
 - Developed degradation-sensitive health features and a GJO-TCN-Transformer pre-training/fine-tuning framework.
 - Achieved **0.319%–0.444% MAPE** across four transfer settings and led the resulting first-author publication.
 
+**Publication process.** The manuscript underwent two major revisions and one minor revision. The revisions strengthened the cross-battery transfer rationale, added ablation studies, clarified the experimental protocol, health features, methodological contribution, and implementation, and improved the figures and journal formatting. The final revision was submitted on 7 Dec 2026, and the manuscript was accepted by the *Journal of The Electrochemical Society* on **16 Dec 2026**.
+
 **[Project page](https://zr057.github.io/projects/battery-soh.html)** · **[DOI](https://doi.org/10.1149/1945-7111/aecfb5)**
 
 ### [Multimodal Autonomous Following Shopping Cart](https://zr057.github.io/projects/follow-me-shopping-robot.html)
