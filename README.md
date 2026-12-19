@@ -6,9 +6,7 @@ Undergraduate student in Intelligent Vehicle Engineering at Hefei University of 
 
 ## Selected research and engineering work
 
-### [Cross-Rate Lithium-Ion Battery SOH Prediction](https://zr057.github.io/projects/battery-soh.html)
-
-**Research question:** Can degradation knowledge learned from public datasets be transferred to self-collected high-rate pouch-cell data for full-life SOH prediction?
+### [Health Prediction of Lithium-ion Batteries via Cross-Rate Transfer Learning Based on a TCN-Transformer Model](https://zr057.github.io/projects/battery-soh.html)
 
 - Conducted full-life high-rate aging tests on three commercial pouch cells and integrated the target-domain data with NASA, CALCE, and XJTU datasets.
 - Developed degradation-sensitive health features and a GJO-TCN-Transformer pre-training/fine-tuning framework.
@@ -18,21 +16,18 @@ Undergraduate student in Intelligent Vehicle Engineering at Hefei University of 
 
 ### [Multimodal Autonomous Following Shopping Cart](https://zr057.github.io/projects/follow-me-shopping-robot.html)
 
-**Research question:** How can a mobile platform maintain stable target following under noisy measurements, moving goals, steering constraints, and indoor obstacles?
-
-- Led a five-member team to develop and validate the sensing–planning–control workflow on a Jetson-based Ackermann mobile robot, then explored transferring the validated system to a shopping-cart application prototype.
+- Led a five-member team to develop and validate a multimodal target-following system on a Jetson-based Ackermann mobile robot, then explored transferring the validated workflow to a shopping-cart application prototype.
+- Integrated UWB AoA/PDOA localization, variable-step Kalman filtering, improved A* global planning, adaptive DWA local planning, and STM32 chassis control.
 - Recorded a mean following distance of **1.39 m**; across three simulated map sizes, the improved A* reduced explored nodes by **51.98%** and cumulative turning angle by **53.09%** on average.
 - The public Python repository reconstructs the planning logic for inspection and testing; it is not presented as the archived ROS source.
 
 **[Project page](https://zr057.github.io/projects/follow-me-shopping-robot.html)** · **[Code repository](https://github.com/zr057/follow-me-shopping-robot)**
 
-### [PHEV Energy and Battery Thermal Management](https://zr057.github.io/projects/phev-energy-thermal.html)
-
-**Research question:** How should fuel use, terminal SOC, battery temperature, and cooling demand be evaluated within one coordinated control framework?
+### [Coordinated Energy and Battery Thermal Management for a PHEV](https://zr057.github.io/projects/phev-energy-thermal.html)
 
 - Independently built a Python simulation linking CLTC-P road load, component efficiency, battery SOC, heat generation, active cooling, and temperature evolution.
 - Implemented CD-CS, ECMS, Thermal ECMS, and a separate offline dynamic-programming benchmark.
-- Compared energy, SOC, and thermal behavior under defined simulation conditions while distinguishing deployable online strategies from the offline global reference.
+- Under the specified online-strategy comparison, Thermal ECMS held the lowest reported peak battery temperature (**35.0°C**) and ended at **0.612 SOC**; the dynamic-programming result is reported separately as an offline global reference.
 
 **[Project page](https://zr057.github.io/projects/phev-energy-thermal.html)** · **[Code repository](https://github.com/zr057/PHEV-Energy-Thermal-Management)**
 
