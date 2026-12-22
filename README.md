@@ -45,8 +45,6 @@ Undergraduate student in Intelligent Vehicle Engineering at Hefei University of 
 | --- | --- |
 | Programming & engineering computing | MATLAB · Python · C++ |
 | Systems & robotics | Ubuntu · ROS · Nav2 |
-| In-vehicle networks | CAN · CAN FD · LIN · Automotive Ethernet |
-| Network testing & analysis | CANoe |
 
 ## Contact
 
