@@ -41,7 +41,12 @@ Undergraduate student in Intelligent Vehicle Engineering at Hefei University of 
 
 ## Technical toolkit
 
-**MATLAB · Python · C++ · transfer learning · time-series modeling · ROS · A* · DWA · PID · UWB sensing · CANoe · CAN/CAN FD · LIN · Automotive Ethernet**
+| Category | Tools and platforms |
+| --- | --- |
+| Programming & engineering computing | MATLAB · Python · C++ |
+| Systems & robotics | Ubuntu · ROS · Nav2 |
+| In-vehicle networks | CAN · CAN FD · LIN · Automotive Ethernet |
+| Network testing & analysis | CANoe |
 
 ## Contact
 
