@@ -41,10 +41,8 @@ Undergraduate student in Intelligent Vehicle Engineering at Hefei University of 
 
 ## Technical toolkit
 
-| Category | Tools and platforms |
-| --- | --- |
-| Programming & engineering computing | MATLAB · Python · C++ |
-| Systems & robotics | Ubuntu · ROS · Nav2 |
+- **Programming & engineering computing:** MATLAB · Python · C++
+- **Systems & robotics:** Ubuntu · ROS · Nav2
 
 ## Contact
 
