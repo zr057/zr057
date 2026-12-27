@@ -32,7 +32,7 @@ Undergraduate student in Intelligent Vehicle Engineering at Hefei University of 
 
 ## Publication
 
-**Rong Zhang**, Xilong Li, and Hai Wang. “Health Prediction of Lithium-ion Batteries via Cross-Rate Transfer Learning Based on a TCN-Transformer Model.” *Journal of The Electrochemical Society* (2026). **[DOI: 10.1149/1945-7111/aecfb5](https://doi.org/10.1149/1945-7111/aecfb5)**
+**Rong Zhang**, Xilong Li, and Hai Wang. “Health Prediction of Lithium-Ion Batteries via Cross-Rate Transfer Learning Based on a TCN-Transformer Model.” *Journal of The Electrochemical Society*, **173**(24), 240515 (2026). **[DOI: 10.1149/1945-7111/aecfb5](https://doi.org/10.1149/1945-7111/aecfb5)**
 
 ## Automotive industry experience
 
